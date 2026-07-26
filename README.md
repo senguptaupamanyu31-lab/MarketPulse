@@ -1,8 +1,7 @@
-
+<img width="1912" height="840" alt="Screenshot 2026-07-26 033004" src="https://github.com/user-attachments/assets/0bed85c3-01ec-4e41-a76e-7d7034bec460" />
+<img width="1848" height="892" alt="Screenshot 2026-07-26 033019" src="https://github.com/user-attachments/assets/4199f822-7180-46d7-a2be-ece08d12c447" />
 <img width="1837" height="917" alt="Screenshot 2026-07-26 033124" src="https://github.com/user-attachments/assets/7964b4ec-956f-40d0-a8c4-af42442212ed" />
 <img width="1866" height="825" alt="Screenshot 2026-07-26 033112" src="https://github.com/user-attachments/assets/1aec19be-6861-43b4-a7e3-09c21309ee6b" />
-<img width="1848" height="892" alt="Screenshot 2026-07-26 033019" src="https://github.com/user-attachments/assets/4199f822-7180-46d7-a2be-ece08d12c447" />
-<img width="1912" height="840" alt="Screenshot 2026-07-26 033004" src="https://github.com/user-attachments/assets/0bed85c3-01ec-4e41-a76e-7d7034bec460" />
 
 
 # 📈 MarketPulse AI
