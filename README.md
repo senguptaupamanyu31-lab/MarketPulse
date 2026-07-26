@@ -1,4 +1,4 @@
-<img width="1378" height="685" alt="Screenshot 2026-07-26 021628" src="https://github.com/user-attachments/assets/e407dc25-ece7-4278-93c4-093c2db53fc2" />![Uploading Screenshot 2026-07-26 033112.png…]()
+
 <img width="1918" height="897" alt="Screenshot 2026-07-26 033101" src="https://github.com/user-attachments/assets/657ad619-a5e8-4116-ba1c-b327cf5464e8" />
 <img width="1855" height="835" alt="Screenshot 2026-07-26 033035" src="https://github.com/user-attachments/assets/6ef93d03-08a2-4b93-a3f9-d2631e9d6878" />
 <img width="1848" height="892" alt="Screenshot 2026-07-26 033019" src="https://github.com/user-attachments/assets/c2e620dc-3569-4cf3-b5cc-8ea6c0ea32b1" />
